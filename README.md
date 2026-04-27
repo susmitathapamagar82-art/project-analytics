@@ -1,2 +1,1 @@
-# project-analytics
-assignment of data analytics
+ttec101-assignment1
